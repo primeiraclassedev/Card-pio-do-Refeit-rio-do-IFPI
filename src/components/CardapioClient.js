@@ -2,9 +2,6 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
-// import refeitorio_ifpi from '@public/refeitorio_ifpi.png';
-// import refeitorio_ifpi from '../../public/refeitorio_ifpi.png';
 
 function getTeresinaNow() {
   const formatter = new Intl.DateTimeFormat('en-CA', {
@@ -50,7 +47,8 @@ export default function CardapioClient({ initialMeals, nonSchoolDays }) {
   const { weekDays, todayISO } = useMemo(() => {
     const now = getTeresinaNow();
     const dayOfWeek = now.getDay();
-    const diffToMonday = dayOfWeek === 0 ? -6 : 1 - dayOfWeek;
+    // Semana começa no domingo (0): no domingo avança +1 dia para a segunda-feira da nova semana
+    const diffToMonday = 1 - dayOfWeek;
     const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() + diffToMonday);
 
     const shortNames = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex'];
@@ -161,7 +159,10 @@ export default function CardapioClient({ initialMeals, nonSchoolDays }) {
         setStatus({
           isOpen: false,
           badgeText: 'Fechado (Fim de Semana)',
-          messageText: 'Próxima refeição: Almoço na segunda-feira às 11h',
+          messageText:
+            dayOfWeek === 0
+              ? 'Próxima refeição: Almoço amanhã (segunda-feira) às 11h'
+              : 'Próxima refeição: Almoço na segunda-feira às 11h',
           iconClass: 'bi-calendar2-week',
           clock,
         });
