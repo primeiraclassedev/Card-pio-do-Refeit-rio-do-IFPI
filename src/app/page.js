@@ -13,7 +13,9 @@ function getTeresinaWeekRange() {
   const [y, m, d] = formatter.format(new Date()).split('-').map(Number);
   const now = new Date(y, m - 1, d);
   const dayOfWeek = now.getDay();
-  const diffToMonday = dayOfWeek === 0 ? -6 : 1 - dayOfWeek;
+
+  // Semana começa no domingo (0): se for domingo, avança +1 dia para a segunda-feira da semana que inicia
+  const diffToMonday = 1 - dayOfWeek;
 
   const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() + diffToMonday);
   const friday = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + 4);
