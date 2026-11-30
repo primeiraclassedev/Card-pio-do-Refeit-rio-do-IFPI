@@ -345,7 +345,7 @@ export default function CardapioClient({ initialMeals, nonSchoolDays }) {
                       {almocoPortions.map((portion) => (
                         <li key={portion.id}>
                           <div className="portion-icon-wrapper">
-                            <i className={`bi ${portion.icone || 'bi-check2-circle'}`}></i>
+                            <i className="bi bi-fork-knife"></i>
                           </div>
                           <span>{portion.nome}</span>
                         </li>
@@ -377,7 +377,7 @@ export default function CardapioClient({ initialMeals, nonSchoolDays }) {
                       {jantarPortions.map((portion) => (
                         <li key={portion.id}>
                           <div className="portion-icon-wrapper">
-                            <i className={`bi ${portion.icone || 'bi-check2-circle'}`}></i>
+                            <i className="bi bi-fork-knife"></i>
                           </div>
                           <span>{portion.nome}</span>
                         </li>
