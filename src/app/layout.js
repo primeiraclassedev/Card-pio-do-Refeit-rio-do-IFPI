@@ -37,7 +37,7 @@ export const metadata = {
   authors: [
     {
       name: 'Johny William Pereira de Sousa',
-      url: 'https://primeiraclasse.dev.br/#johny-william',
+      url: 'https://primeiraclasse.dev.br/equipe/johny-william-pereira-de-sousa',
     },
     {
       name: 'Kaleo Cordeiro de Abreu',
