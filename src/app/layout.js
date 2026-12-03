@@ -41,15 +41,15 @@ export const metadata = {
     },
     {
       name: 'Kaleo Cordeiro de Abreu',
-      url: 'https://primeiraclasse.dev.br/#kaleo-cordeiro',
+      url: 'https://primeiraclasse.dev.br/equipe/kaleo-cordeiro-de-abreu',
     },
     {
       name: 'Roberto Carlos Cavalcante Lima Filho',
-      url: 'https://primeiraclasse.dev.br/#roberto-carlos',
+      url: 'https://primeiraclasse.dev.br/equipe/roberto-carlos-cavalcante-lima-filho',
     },
     {
       name: 'Sara Juliana Lima Ferreira',
-      url: 'https://primeiraclasse.dev.br/#sara-juliana',
+      url: 'https://primeiraclasse.dev.br/equipe/sara-juliana-lima-ferreira',
     },
     {
       name: 'Primeira Classe',
